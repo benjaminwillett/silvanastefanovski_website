@@ -94,7 +94,7 @@ p { margin: 0 0 1em; }
   width: 150%;
   padding: .55em 0;
   transform: translateY(-50%) rotate(-24deg);
-  background: #8b2734;
+  background: rgba(139, 39, 52, .86);
   color: #fff;
   font-size: clamp(.9rem, 2vw, 1.3rem);
   font-weight: 700;
