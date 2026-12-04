@@ -32,7 +32,7 @@
         btn.setAttribute("aria-label", "Enlarge " + (w.title || "artwork"));
         var img = el("img");
         img.src = w.image;
-        img.alt = (w.title || "Painting") + " by Silvana Stefanovski";
+        img.alt = w.alt || (w.title || "Painting") + " by Silvana Stefanovski";
         img.loading = "lazy";
         frame.appendChild(img);
         btn.appendChild(frame);
@@ -71,7 +71,7 @@
     current = (i + visible.length) % visible.length;
     var w = visible[current];
     lbImg.src = w.image;
-    lbImg.alt = (w.title || "Painting") + " by Silvana Stefanovski";
+    lbImg.alt = w.alt || (w.title || "Painting") + " by Silvana Stefanovski";
     lbCap.textContent = "";
     if (w.title) lbCap.appendChild(el("em", "", w.title));
     lbCap.appendChild(document.createTextNode(details(w)));

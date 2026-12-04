@@ -15,11 +15,10 @@ window.SITE = {
     //   image: "assets/works/file-name.jpg",
     //   sold: false
     // },
-    { title: "", year: "", medium: "", size: "", series: "Motherhood", image: "" },
-    { title: "", year: "", medium: "", size: "", series: "Place", image: "" },
-    { title: "", year: "", medium: "", size: "", series: "Identity", image: "" },
-    { title: "", year: "", medium: "", size: "", series: "Place", image: "" },
-    { title: "", year: "", medium: "", size: "", series: "Motherhood", image: "" },
-    { title: "", year: "", medium: "", size: "", series: "Identity", image: "" }
+    { image: "assets/works/yellow-florals.webp", alt: "Purple, pink and teal brushstrokes across a yellow field" },
+    { image: "assets/works/flowers-in-vase.webp", alt: "Orange and yellow flowers in a patterned vase against a green background" },
+    { image: "assets/works/purple-florals.webp", alt: "Dense pink and purple flower forms with green and ochre accents" },
+    { image: "assets/works/pink-and-blue-florals.webp", alt: "Pink, blue and copper flower forms over a dark background" },
+    { image: "assets/works/red-florals.webp", alt: "Textured red and pink flower forms with blue accents in a wooden frame" }
   ]
 };
