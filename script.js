@@ -17,7 +17,7 @@
   }
 
   function details(w) {
-    return [w.medium, w.size, w.year].filter(Boolean).join(" · ") + (w.sold ? " · Sold" : "");
+    return [w.medium, w.size, w.year, w.sold ? "Sold" : ""].filter(Boolean).join(" · ");
   }
 
   function render(series) {
@@ -35,6 +35,11 @@
         img.alt = w.alt || (w.title || "Painting") + " by Silvana Stefanovski";
         img.loading = "lazy";
         frame.appendChild(img);
+        if (w.sold) {
+          var sticker = el("span", "sold-sticker", "Sold");
+          sticker.setAttribute("aria-hidden", "true");
+          frame.appendChild(sticker);
+        }
         btn.appendChild(frame);
         var idx = visible.push(w) - 1;
         btn.addEventListener("click", function () { open(idx); });
